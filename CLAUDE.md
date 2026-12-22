@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 Repo de clase terminado (2024): prácticas, exámenes y el ERP final del curso de Python POO. No borres ni muevas trabajos ni los `.zip` de entrega; solo mantenimiento (README, MAPA.md, .gitignore).
 
